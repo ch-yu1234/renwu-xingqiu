@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>任务星球</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6fb;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#20243a}
+header{background:linear-gradient(135deg,#6558ef,#9674ff);color:white;padding:30px 20px 35px;border-radius:0 0 25px 25px}
+header h1{margin:0;font-size:28px}
+header p{margin:10px 0 0;font-size:14px}
+.container{padding:18px}
+.balance{background:white;padding:20px;border-radius:18px;margin-top:-12px;box-shadow:0 5px 20px #2221}
+.balance small{color:#888}
+.balance h2{font-size:30px;color:#6558ef;margin:8px 0}
+.section-title{font-size:19px;margin:25px 0 14px}
+.task{background:white;border-radius:16px;padding:17px;margin-bottom:13px}
+.task h3{margin:0 0 9px;font-size:16px}
+.task p{font-size:13px;color:#888;margin:0 0 13px}
+.reward{color:#f08a35;font-weight:bold}
+.task button{float:right;border:0;background:#6558ef;color:white;padding:9px 17px;border-radius:20px}
+.task:after{content:"";display:block;clear:both}
+nav{position:fixed;bottom:0;left:0;right:0;background:white;padding:15px;display:flex;justify-content:space-around;box-shadow:0 -3px 15px #0001;font-size:13px}
+footer{height:65px}
+</style>
+</head>
+<body>
+<header>
+<h1>🌟 任务星球</h1>
+<p>完成任务，收获属于你的奖励</p>
+</header>
+<div class="container">
+<div class="balance">
+<small>我的奖励余额</small>
+<h2>¥ 0.00</h2>
+<small>努力完成任务，积累更多奖励</small>
+</div>
+<h2 class="section-title">🔥 每日精选任务</h2>
+<div class="task">
+<h3>📱 每日签到</h3>
+<p>每天登录平台即可参与</p>
+<span class="reward">奖励 ¥0.50</span>
+<button onclick="alert('任务功能正在建设中')">去完成</button>
+</div>
+<div class="task">
+<h3>📝 完成新手任务</h3>
+<p>了解任务星球的基本规则</p>
+<span class="reward">奖励 ¥2.00</span>
+<button onclick="alert('任务功能正在建设中')">去完成</button>
+</div>
+<div class="task">
+<h3>🎯 每日浏览任务</h3>
+<p>浏览平台指定内容</p>
+<span class="reward">奖励 ¥1.00</span>
+<button onclick="alert('任务功能正在建设中')">去完成</button>
+</div>
+<footer></footer>
+</div>
+<nav>
+<span>🏠 首页</span>
+<span>📋 任务</span>
+<span>💰 奖励</span>
+<span>👤 我的</span>
+</nav>
+</body>
+</html>
